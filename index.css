@@ -1,0 +1,47 @@
+
+    body{
+       background: rgb(95, 81, 2);
+
+
+        
+    }
+        
+    
+.x{
+    font-family: cairo;
+    font-size: 100px;
+    text-align: center;
+    text-transform: uppercase;
+    color:gold;
+
+}
+.h{
+font-weight: 100;
+}
+#j{
+    letter-spacing: 50px;
+}
+table{
+     line-height: 50px;
+
+}
+img{
+   width: 100;
+   height: 200px;
+   border: 20px gold groove;
+}
+table{
+    border: 30px gold groove;
+}
+
+a{
+    font-size: 30px;
+
+}
+    
+
+
+
+
+
+
